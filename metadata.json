@@ -1,0 +1,7 @@
+{
+  "name": "NovaAI - Intelligent Chatbot Platform",
+  "description": "A premium AI-powered chatbot landing page featuring live Gemini-powered demo, feature highlights, and modern responsive design.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
